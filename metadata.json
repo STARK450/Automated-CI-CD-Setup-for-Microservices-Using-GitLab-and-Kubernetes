@@ -1,0 +1,5 @@
+{
+  "name": "Microservice CI/CD Automator",
+  "description": "An interactive dashboard for automating the setup of GitLab CI, Podman container builds, and Kubernetes deployments for microservices, reducing manual setup errors and standardizing delivery pipelines.",
+  "requestFramePermissions": []
+}
